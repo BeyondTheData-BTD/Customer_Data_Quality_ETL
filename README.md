@@ -137,15 +137,14 @@ Focus Areas: ETL Development | Data Quality | Data Validation | Error Handling |
 
 
 
-
 ## Project Execution & Results
 
-The following screenshots demonstrate the successful execution of the SSIS package and the project results.
+The following screenshots demonstrate the successful execution of the SSIS package and the data flow results.
 
-### Execution Results
+### 1. SSIS Package Execution
 
-![SSIS Package Execution Result](./Result%202026-12-05%20234219.png)
+![SSIS Package Execution Result](./Files/Result%202026-12-05%20234219.png)
 
-### Data Flow Results
+### 2. SSIS Data Flow Results
 
-![SSIS Data Flow Result](./Result.2026-12-05%20234112.png)
+![SSIS Data Flow Result](./Files/Result.2026-12-05%20234112.png)
