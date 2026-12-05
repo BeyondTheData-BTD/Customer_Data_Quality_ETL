@@ -1,5 +1,5 @@
 # Customer_Data_Quality_ETL
-[12/5/2026 11:29 PM] Niki✨: Customer Data Quality ETL Pipeline
+Customer Data Quality ETL Pipeline
 An SSIS-based ETL project focused on data validation, transformation, error handling, and data quality management using SQL Server.
 Project Overview
 Data quality is a critical part of any reliable data analytics and business intelligence solution. Inconsistent formats, missing values, invalid data types, and duplicate records can negatively affect reporting and decision-making.
@@ -61,7 +61,7 @@ TRUNCATE TABLE dbo.Error_Customers;
 TRUNCATE TABLE dbo.incomplete_customers;
 TRUNCATE TABLE dbo.Valid_Customers;
 A success precedence constraint connects the SQL Task to the Data Flow Task.
-[12/5/2026 11:29 PM] Niki✨: This ensures that the data flow starts only after the cleanup task completes successfully.
+This ensures that the data flow starts only after the cleanup task completes successfully.
 As a result, each execution produces a fresh and consistent output based on the current source data.
 Data Quality Validation
 After executing the SSIS package, SQL queries were used to validate the results.
