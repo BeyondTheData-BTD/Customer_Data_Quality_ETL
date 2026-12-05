@@ -18,7 +18,7 @@ Prevent duplicate records when the package is executed multiple times.
 Validate the final results using SQL queries.
 Technologies & Tools
 
-Source Data
+# Source Data
 The pipeline uses a synthetic customer dataset containing 200 records.
 The source data includes the following columns:
 
@@ -94,6 +94,7 @@ Implementing repeatable ETL execution.
 Validating data quality and uniqueness using SQL queries.
 Designing a structured and maintainable data processing workflow.
 Project Structure
+
 Customer-Data-Quality-ETL/
 │
 ├── Data/
@@ -105,7 +106,9 @@ Customer-Data-Quality-ETL/
 ├── Project.params
 │
 └── README.md
+
 The repository structure may be updated as additional project files and documentation are added.
+
 How to Run the Project
 Prerequisites
 Microsoft SQL Server
@@ -128,5 +131,6 @@ By implementing separate error-handling paths, data quality checks, and repeatab
 The goal is not simply to move data from one system to another, but to make sure the data being loaded is usable, consistent, and trustworthy.
 
 Project: Customer Data Quality ETL
+
 Tools: SSIS | SQL Server | T-SQL | Visual Studio | Excel
 Focus Areas: ETL Development | Data Quality | Data Validation | Error Handling | Data Transformation
