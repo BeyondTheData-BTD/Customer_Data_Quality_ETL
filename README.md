@@ -134,3 +134,18 @@ Project: Customer Data Quality ETL
 
 Tools: SSIS | SQL Server | T-SQL | Visual Studio | Excel
 Focus Areas: ETL Development | Data Quality | Data Validation | Error Handling | Data Transformation
+
+
+
+
+## Project Execution & Results
+
+The following screenshots demonstrate the successful execution of the SSIS package and the project results.
+
+### Execution Results
+
+![SSIS Package Execution Result](./Result%202026-12-05%20234219.png)
+
+### Data Flow Results
+
+![SSIS Data Flow Result](./Result.2026-12-05%20234112.png)
