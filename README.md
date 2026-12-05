@@ -1,6 +1,7 @@
 # Customer_Data_Quality_ETL
 Customer Data Quality ETL Pipeline
 An SSIS-based ETL project focused on data validation, transformation, error handling, and data quality management using SQL Server.
+
 Project Overview
 Data quality is a critical part of any reliable data analytics and business intelligence solution. Inconsistent formats, missing values, invalid data types, and duplicate records can negatively affect reporting and decision-making.
 This project demonstrates how to build an ETL pipeline using SQL Server Integration Services (SSIS) to process raw customer data, identify data quality issues, separate valid and incomplete records, and redirect conversion errors into dedicated SQL Server tables.
